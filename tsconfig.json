@@ -1,0 +1,10 @@
+{
+    "extends": "./temp/tsconfig.cocos.json",
+    "compilerOptions": {
+        "ignoreDeprecations": "6.0",
+        "strict": false,
+        "esModuleInterop": true,
+        "target": "ES2022",
+        "module": "es6"
+    }
+}

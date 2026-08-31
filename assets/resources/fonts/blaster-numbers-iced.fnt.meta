@@ -1,0 +1,156 @@
+{
+  "ver": "1.0.6",
+  "importer": "bitmap-font",
+  "imported": true,
+  "uuid": "9e406cd3-48c9-43c8-8f0e-7860850de1a3",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "spriteFrameUuid": "cace324f-e696-4088-b195-83a9be0f31ab@f9941",
+    "rawTextureUuid": "cace324f-e696-4088-b195-83a9be0f31ab",
+    "fontSize": 100,
+    "_fntConfig": {
+      "commonHeight": 100,
+      "fontSize": 100,
+      "atlasName": "blaster-numbers-iced.png",
+      "fontDefDictionary": {
+        "32": {
+          "rect": {
+            "x": 401,
+            "y": 370,
+            "width": 1,
+            "height": 1
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 8
+        },
+        "48": {
+          "rect": {
+            "x": 12,
+            "y": 17,
+            "width": 80,
+            "height": 93
+          },
+          "xOffset": 0,
+          "yOffset": 3,
+          "xAdvance": 80
+        },
+        "49": {
+          "rect": {
+            "x": 131,
+            "y": 19,
+            "width": 50,
+            "height": 90
+          },
+          "xOffset": 15,
+          "yOffset": 5,
+          "xAdvance": 80
+        },
+        "50": {
+          "rect": {
+            "x": 222,
+            "y": 18,
+            "width": 75,
+            "height": 91
+          },
+          "xOffset": 2,
+          "yOffset": 4,
+          "xAdvance": 80
+        },
+        "51": {
+          "rect": {
+            "x": 326,
+            "y": 18,
+            "width": 75,
+            "height": 91
+          },
+          "xOffset": 2,
+          "yOffset": 4,
+          "xAdvance": 80
+        },
+        "52": {
+          "rect": {
+            "x": 9,
+            "y": 147,
+            "width": 85,
+            "height": 89
+          },
+          "xOffset": -3,
+          "yOffset": 5,
+          "xAdvance": 80
+        },
+        "53": {
+          "rect": {
+            "x": 119,
+            "y": 146,
+            "width": 74,
+            "height": 91
+          },
+          "xOffset": 3,
+          "yOffset": 4,
+          "xAdvance": 80
+        },
+        "54": {
+          "rect": {
+            "x": 220,
+            "y": 146,
+            "width": 79,
+            "height": 92
+          },
+          "xOffset": 0,
+          "yOffset": 4,
+          "xAdvance": 80
+        },
+        "55": {
+          "rect": {
+            "x": 326,
+            "y": 147,
+            "width": 76,
+            "height": 89
+          },
+          "xOffset": 2,
+          "yOffset": 5,
+          "xAdvance": 80
+        },
+        "56": {
+          "rect": {
+            "x": 12,
+            "y": 273,
+            "width": 79,
+            "height": 93
+          },
+          "xOffset": 0,
+          "yOffset": 3,
+          "xAdvance": 80
+        },
+        "57": {
+          "rect": {
+            "x": 117,
+            "y": 274,
+            "width": 77,
+            "height": 92
+          },
+          "xOffset": 1,
+          "yOffset": 4,
+          "xAdvance": 80
+        },
+        "63": {
+          "rect": {
+            "x": 223,
+            "y": 274,
+            "width": 73,
+            "height": 92
+          },
+          "xOffset": 3,
+          "yOffset": 4,
+          "xAdvance": 80
+        }
+      },
+      "kerningDict": {}
+    },
+    "textureUuid": "cace324f-e696-4088-b195-83a9be0f31ab"
+  }
+}

@@ -1,0 +1,508 @@
+[
+  {
+    "__type__": "cc.SceneAsset",
+    "_name": "Main",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "_native": "",
+    "scene": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Scene",
+    "_name": "Main",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "_parent": null,
+    "_children": [
+      {
+        "__id__": 2
+      }
+    ],
+    "_active": true,
+    "_components": [],
+    "_prefab": null,
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_mobility": 0,
+    "_layer": 1073741824,
+    "_euler": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "autoReleaseAssets": false,
+    "_globals": {
+      "__id__": 4
+    },
+    "_id": "f73c75ac-7e05-4823-9d66-424bf1515f47"
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "GameApp",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "_parent": {
+      "__id__": 1
+    },
+    "_children": [],
+    "_active": true,
+    "_components": [
+      {
+        "__id__": 3
+      }
+    ],
+    "_prefab": null,
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_mobility": 0,
+    "_layer": 1073741824,
+    "_euler": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_id": "b37f98dd-cb63-48d0-8ef4-08c48e1ed411"
+  },
+  {
+    "__type__": "4f180L4XztPcpXnZj0iDJ7B",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 2
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "levelResourcePath": "config/levels/level-001",
+    "homeSceneName": "Home",
+    "gameplayPrefabAssets": [
+      {
+        "__uuid__": "8a37b519-e6e3-43d4-a252-15a0278535dc@a83fe",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "a831ff10-4ec5-4987-8f2b-232bd06924e9@091bd",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "61eecfda-29e1-4482-baef-a40cf4795876@4f0a6",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "329394cf-af2c-4024-921a-879c77aff1ee@0bb45",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "6a5d3173-0d4a-484d-8327-ac7b61d134a4@92322",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "ccb63ae3-2ed1-47aa-a930-6b16e72dbf33@0ae5a",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "8508b2db-cf3a-46d1-bed3-92a80d31f4d6@1b492",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "74b7495e-0d42-4650-9e90-172c3c0b6637@94397",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "a9513549-6b62-4bb4-b1f0-3c652e64c26a@8ce57",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "9ade8497-44f8-455d-aac7-0e111fd2c217@051e3",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "9709f93f-f00d-4fee-a8e8-7ff9d2fd9283@edac5",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "cfde24de-dfca-45d2-8bd4-544df047702e@eec94",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "61eb8e46-41da-4019-b0da-5e1dfd6fe49a@1fac7",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "06603063-f2fb-43e6-a1c5-b4bf70c75676@285ec",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "8192d759-52fe-435a-b57a-702c558c7e44@89dd3",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "383a89ad-4ac1-48d6-9c40-13bd0f18cd37@ea25d",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "b216b2f1-3495-45ca-b347-80fba8b49e89@eb4fa",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "28952a05-60bc-4879-bfa0-87e9d308753b@2d594",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "fe870a95-d989-42d2-9996-035d97a61ce3@db5b6",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "7b9b89fe-b5da-4106-92df-36bda0064baf@64f61",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "c1be4f6d-377b-4332-9a79-2d2028a82fcb@ed7e7",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "2121fb6c-2929-414b-95f6-0cac2dcd8d3f@6b047",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "4a6c0873-54a8-4e8b-8f1b-53c670cb5029@a4319",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "eabe4693-1f28-4b49-8592-269b5ddb046b@4af12",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "457756dc-b6be-4f07-aeba-cb1485c9dc00@3c887",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "282ba907-c43c-43e8-bc6c-3ccb71b234f9@8c6b2",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "843b3191-2083-4492-9428-5b8f737ed919@8796d",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "6b8ab530-f7fe-4c6b-a73a-0e3780915ecc@6a7d5",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "a7e8adf8-81b9-4941-9c60-e2409bf97036@217a7",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "78389ca5-0e9d-41c1-a014-c86b2df007b8@ad873",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "5e795afb-bdce-4653-8fd0-a199cd5618ad@528fc",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "a8570db8-6a3e-49bd-be37-a30fc95bce44@b641c",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "8bdd142b-b704-4c43-9dce-cf99beb1e357@bdb76",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "3cde8064-8f41-4528-96db-d777dc7ac0c9@779ba",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "53682de4-0f92-4ae6-a72e-aadbac9b739b@ba4a2",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "201b04d4-2487-4b11-ad4b-95177dab5fc1@c433c",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "e39cb8c3-fcb6-4f4b-bc5a-6127b80ca235@08ca1",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "1468ced3-0862-480e-bad8-42804e3fb998@72384",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "78435729-e10d-4e80-a3b7-8a5c0175b0ea@b9a38",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "86fa8039-8851-4b86-b2f6-adcabfa3a2b6@c42e3",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "c45aeeb9-cdb9-4a5b-a2b8-a9f2b2fbae96@aa1b9",
+        "__expectedType__": "cc.Prefab"
+      },
+      {
+        "__uuid__": "eaf4938d-8909-41f3-9f02-635d39770145@96503",
+        "__expectedType__": "cc.Prefab"
+      }
+    ],
+    "gameBackgroundPrefab": {
+      "__uuid__": "9206421a-6174-4bb5-b0f8-65d77c543101",
+      "__expectedType__": "cc.Prefab"
+    },
+    "gameUiPrefab": {
+      "__uuid__": "c4a2cf38-13dd-4ef1-9da5-04ba487e3102",
+      "__expectedType__": "cc.Prefab"
+    },
+    "settingsPopupPrefab": {
+      "__uuid__": "5e493762-b533-4449-8527-2d70be625809",
+      "__expectedType__": "cc.Prefab"
+    },
+    "exitRestartConfirmPopupPrefab": {
+      "__uuid__": "8a7013a5-6d52-4b29-a043-dbb0c78db50b",
+      "__expectedType__": "cc.Prefab"
+    },
+    "rewardReceivedPopupPrefab": {
+      "__uuid__": "996a1bbc-c6ca-4563-a49c-79af3fc3bf5a",
+      "__expectedType__": "cc.Prefab"
+    },
+    "staminaRecoveryPopupPrefab": {
+      "__uuid__": "d0b2f9c6-a04d-4b40-bc5a-c41a7ce149c1",
+      "__expectedType__": "cc.Prefab"
+    },
+    "propPurchasePopupPrefab": {
+      "__uuid__": "e5785bc6-bc7e-44bd-a0b3-18ddff761394",
+      "__expectedType__": "cc.Prefab"
+    },
+    "propGuidePopupPrefab": {
+      "__uuid__": "31898533-3e63-4dfa-8db4-c63a2e1c44e6",
+      "__expectedType__": "cc.Prefab"
+    },
+    "gameplayUnlockPopupPrefab": {
+      "__uuid__": "638da33d-556d-44a2-b134-29c9cd0dbd76",
+      "__expectedType__": "cc.Prefab"
+    },
+    "megaMergeGuidePopupPrefab": {
+      "__uuid__": "75315e6f-2de5-47f1-87a3-e13e9f771aa1",
+      "__expectedType__": "cc.Prefab"
+    },
+    "vacuumBoosterPrefab": {
+      "__uuid__": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@48ca9",
+      "__expectedType__": "cc.Prefab"
+    },
+    "_id": "2fAkk9AkdMlo4gkEJN08kz"
+  },
+  {
+    "__type__": "cc.SceneGlobals",
+    "ambient": {
+      "__id__": 5
+    },
+    "shadows": {
+      "__id__": 6
+    },
+    "_skybox": {
+      "__id__": 7
+    },
+    "fog": {
+      "__id__": 8
+    },
+    "octree": {
+      "__id__": 9
+    },
+    "skin": {
+      "__id__": 10
+    },
+    "lightProbeInfo": {
+      "__id__": 11
+    },
+    "postSettings": {
+      "__id__": 12
+    },
+    "bakedWithStationaryMainLight": false,
+    "bakedWithHighpLightmap": false
+  },
+  {
+    "__type__": "cc.AmbientInfo",
+    "_skyColorHDR": {
+      "__type__": "cc.Vec4",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "w": 0.520833125
+    },
+    "_skyColor": {
+      "__type__": "cc.Vec4",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "w": 0.520833125
+    },
+    "_skyIllumHDR": 20000,
+    "_skyIllum": 20000,
+    "_groundAlbedoHDR": {
+      "__type__": "cc.Vec4",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_groundAlbedo": {
+      "__type__": "cc.Vec4",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_skyColorLDR": {
+      "__type__": "cc.Vec4",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "w": 1
+    },
+    "_skyIllumLDR": 20000,
+    "_groundAlbedoLDR": {
+      "__type__": "cc.Vec4",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    }
+  },
+  {
+    "__type__": "cc.ShadowsInfo",
+    "_enabled": false,
+    "_type": 0,
+    "_normal": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "_distance": 0,
+    "_planeBias": 1,
+    "_shadowColor": {
+      "__type__": "cc.Color",
+      "r": 76,
+      "g": 76,
+      "b": 76,
+      "a": 255
+    },
+    "_maxReceived": 4,
+    "_size": {
+      "__type__": "cc.Vec2",
+      "x": 1024,
+      "y": 1024
+    }
+  },
+  {
+    "__type__": "cc.SkyboxInfo",
+    "_envLightingType": 0,
+    "_envmapHDR": null,
+    "_envmap": null,
+    "_envmapLDR": null,
+    "_diffuseMapHDR": null,
+    "_diffuseMapLDR": null,
+    "_enabled": false,
+    "_useHDR": true,
+    "_editableMaterial": null,
+    "_reflectionHDR": null,
+    "_reflectionLDR": null,
+    "_rotationAngle": 0
+  },
+  {
+    "__type__": "cc.FogInfo",
+    "_type": 0,
+    "_fogColor": {
+      "__type__": "cc.Color",
+      "r": 200,
+      "g": 200,
+      "b": 200,
+      "a": 255
+    },
+    "_enabled": false,
+    "_fogDensity": 0.3,
+    "_fogStart": 0.5,
+    "_fogEnd": 300,
+    "_fogAtten": 5,
+    "_fogTop": 1.5,
+    "_fogRange": 1.2,
+    "_accurate": false
+  },
+  {
+    "__type__": "cc.OctreeInfo",
+    "_enabled": false,
+    "_minPos": {
+      "__type__": "cc.Vec3",
+      "x": -1024,
+      "y": -1024,
+      "z": -1024
+    },
+    "_maxPos": {
+      "__type__": "cc.Vec3",
+      "x": 1024,
+      "y": 1024,
+      "z": 1024
+    },
+    "_depth": 8
+  },
+  {
+    "__type__": "cc.SkinInfo",
+    "_enabled": true,
+    "_blurRadius": 0.01,
+    "_sssIntensity": 3
+  },
+  {
+    "__type__": "cc.LightProbeInfo",
+    "_giScale": 1,
+    "_giSamples": 1024,
+    "_bounces": 2,
+    "_reduceRinging": 0,
+    "_showProbe": false,
+    "_showWireframe": true,
+    "_showConvex": false,
+    "_data": null,
+    "_lightProbeSphereVolume": 1
+  },
+  {
+    "__type__": "cc.PostSettingsInfo",
+    "_toneMappingType": 0
+  }
+]

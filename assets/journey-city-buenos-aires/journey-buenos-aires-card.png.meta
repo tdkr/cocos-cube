@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "f6baf458-f720-4b0c-86bd-62d0f524f1bc",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "f6baf458-f720-4b0c-86bd-62d0f524f1bc@6c48a",
+      "displayName": "journey-buenos-aires-card",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "f6baf458-f720-4b0c-86bd-62d0f524f1bc",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "id": "f9941",
+      "imported": true,
+      "uuid": "f6baf458-f720-4b0c-86bd-62d0f524f1bc@f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -338,
+            -181.5,
+            0,
+            338,
+            -181.5,
+            0,
+            -338,
+            181.5,
+            0,
+            338,
+            181.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            363,
+            676,
+            363,
+            0,
+            0,
+            676,
+            0
+          ],
+          "nuv": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "minPos": [
+            -338,
+            -181.5,
+            0
+          ],
+          "maxPos": [
+            338,
+            181.5,
+            0
+          ]
+        },
+        "imageUuidOrDatabaseUri": "f6baf458-f720-4b0c-86bd-62d0f524f1bc@6c48a",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 676,
+        "height": 363,
+        "rawWidth": 676,
+        "rawHeight": 363,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "isUuid": true,
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "ver": "1.0.12",
+      "displayName": "journey-buenos-aires-card"
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "f6baf458-f720-4b0c-86bd-62d0f524f1bc@6c48a"
+  }
+}

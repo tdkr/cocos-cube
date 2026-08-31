@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "ae532f5b-a42c-45b6-91fb-5ef3524bb6c4",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "ae532f5b-a42c-45b6-91fb-5ef3524bb6c4@6c48a",
+      "displayName": "time_card",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "ae532f5b-a42c-45b6-91fb-5ef3524bb6c4",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "id": "f9941",
+      "imported": true,
+      "uuid": "ae532f5b-a42c-45b6-91fb-5ef3524bb6c4@f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "imageUuidOrDatabaseUri": "ae532f5b-a42c-45b6-91fb-5ef3524bb6c4@6c48a",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": 0.5,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 192,
+        "height": 57,
+        "rawWidth": 194,
+        "rawHeight": 58,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "vertices": {
+          "rawPosition": [
+            -96,
+            -28.5,
+            0,
+            96,
+            -28.5,
+            0,
+            -96,
+            28.5,
+            0,
+            96,
+            28.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            58,
+            192,
+            58,
+            0,
+            1,
+            192,
+            1
+          ],
+          "nuv": [
+            0,
+            0.017241379310344827,
+            0.9896907216494846,
+            0.017241379310344827,
+            0,
+            1,
+            0.9896907216494846,
+            1
+          ],
+          "minPos": [
+            -96,
+            -28.5,
+            0
+          ],
+          "maxPos": [
+            96,
+            28.5,
+            0
+          ]
+        },
+        "isUuid": true,
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "ver": "1.0.12",
+      "displayName": "time_card"
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "ae532f5b-a42c-45b6-91fb-5ef3524bb6c4@6c48a"
+  }
+}

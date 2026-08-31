@@ -1,0 +1,39 @@
+---
+description: Cocos Creator 项目通用约定（全局对象、编译产物、UUID 注释、中文沟通）
+alwaysApply: true
+---
+
+# 项目背景
+
+本项目基于 Cocos Creator，发布的H5小游戏。`assets/_scripts/*.ts` 是源码，`_scripts/*.js` 是 rollup 打出来的产物。
+
+# 编译产物只读
+
+`_scripts/*.js`是构建产物，**只读**，仅作为参考还原 `assets/_scripts/*.ts` 源码用。
+
+- 禁止编辑、格式化、重写 `_scripts/*.js`
+- 当用户让"根据 *.js 重写某个 .ts"时，把 *.js 当作真值源，源码 .ts 向其对齐
+
+# UUID 注释禁止删除
+
+`assets/_scripts/*.ts` 顶部的注释是 Cocos 资源标识，删除会导致 .meta 关联丢失、场景里的脚本组件全部变红。
+
+```typescript
+/*uuid:7bcca05e-8b19-4c58-a7d8-650bbb2afe97,compressedUuid:7bccaBeixlMWKfYZQu7Kv6X*/
+```
+
+- 重写、格式化、整理 import 时**必须保留**该注释行
+- `/*generateKey:*/` 占位注释也保留
+
+# 禁止用注释跳过错误检查
+
+禁止用@ts-ignore跳过错误检查
+
+# 类型推断
+
+类型推断不要用具体类型用any
+
+# 补全@property
+
+补全@property
+

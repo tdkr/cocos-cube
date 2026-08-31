@@ -1,0 +1,17 @@
+info face="blaster-numbers-iced" size=100 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=0,0 outline=0
+common lineHeight=100 base=100 scaleW=512 scaleH=512 pages=1 packed=0 alphaChnl=0 redChnl=4 greenChnl=4 blueChnl=4
+page id=0 file="blaster-numbers-iced.png"
+chars count=12
+char id=32 x=401 y=370 width=1 height=1 xoffset=0 yoffset=0 xadvance=8 page=0 chnl=15
+char id=48 x=12 y=17 width=80 height=93 xoffset=0 yoffset=3 xadvance=80 page=0 chnl=15
+char id=49 x=131 y=19 width=50 height=90 xoffset=15 yoffset=5 xadvance=80 page=0 chnl=15
+char id=50 x=222 y=18 width=75 height=91 xoffset=2 yoffset=4 xadvance=80 page=0 chnl=15
+char id=51 x=326 y=18 width=75 height=91 xoffset=2 yoffset=4 xadvance=80 page=0 chnl=15
+char id=52 x=9 y=147 width=85 height=89 xoffset=-3 yoffset=5 xadvance=80 page=0 chnl=15
+char id=53 x=119 y=146 width=74 height=91 xoffset=3 yoffset=4 xadvance=80 page=0 chnl=15
+char id=54 x=220 y=146 width=79 height=92 xoffset=0 yoffset=4 xadvance=80 page=0 chnl=15
+char id=55 x=326 y=147 width=76 height=89 xoffset=2 yoffset=5 xadvance=80 page=0 chnl=15
+char id=56 x=12 y=273 width=79 height=93 xoffset=0 yoffset=3 xadvance=80 page=0 chnl=15
+char id=57 x=117 y=274 width=77 height=92 xoffset=1 yoffset=4 xadvance=80 page=0 chnl=15
+char id=63 x=223 y=274 width=73 height=92 xoffset=3 yoffset=4 xadvance=80 page=0 chnl=15
+kernings count=0

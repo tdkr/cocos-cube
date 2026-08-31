@@ -1,0 +1,79 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "06603063-f2fb-43e6-a1c5-b4bf70c75676",
+  "files": [],
+  "subMetas": {
+    "14663": {
+      "importer": "gltf-mesh",
+      "uuid": "06603063-f2fb-43e6-a1c5-b4bf70c75676@14663",
+      "displayName": "",
+      "id": "14663",
+      "name": "m1c39.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 972
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "285ec": {
+      "importer": "gltf-scene",
+      "uuid": "06603063-f2fb-43e6-a1c5-b4bf70c75676@285ec",
+      "displayName": "",
+      "id": "285ec",
+      "name": "s37ab6.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "normals": 2,
+    "tangents": 2,
+    "mountAllAnimationsOnPrefab": true,
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "06603063-f2fb-43e6-a1c5-b4bf70c75676@14663"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "06603063-f2fb-43e6-a1c5-b4bf70c75676@285ec"
+      ]
+    },
+    "materials": {}
+  }
+}

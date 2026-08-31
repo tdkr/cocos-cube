@@ -1,0 +1,15 @@
+{
+  "ver": "1.2.7",
+  "importer": "spine-data",
+  "imported": true,
+  "uuid": "cdc22613-d461-4d7b-be33-9ed55812b338",
+  "files": [
+    ".bin",
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "syncNodeName": "UINew7Quest_openbox",
+    "atlasUuid": "2f8c83ec-6ef4-4334-a857-0f2358fc15b7"
+  }
+}

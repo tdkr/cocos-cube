@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "dc9eae0f-5126-4436-a5bb-a9882ebd44bb",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "dc9eae0f-5126-4436-a5bb-a9882ebd44bb@6c48a",
+      "displayName": "world-confetti",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "dc9eae0f-5126-4436-a5bb-a9882ebd44bb",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "id": "f9941",
+      "imported": true,
+      "uuid": "dc9eae0f-5126-4436-a5bb-a9882ebd44bb@f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -61,
+            -59,
+            0,
+            61,
+            -59,
+            0,
+            -61,
+            59,
+            0,
+            61,
+            59,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            2,
+            121,
+            124,
+            121,
+            2,
+            3,
+            124,
+            3
+          ],
+          "nuv": [
+            0.015625,
+            0.0234375,
+            0.96875,
+            0.0234375,
+            0.015625,
+            0.9453125,
+            0.96875,
+            0.9453125
+          ],
+          "minPos": [
+            -61,
+            -59,
+            0
+          ],
+          "maxPos": [
+            61,
+            59,
+            0
+          ]
+        },
+        "imageUuidOrDatabaseUri": "dc9eae0f-5126-4436-a5bb-a9882ebd44bb@6c48a",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": -2,
+        "trimX": 2,
+        "trimY": 7,
+        "width": 122,
+        "height": 118,
+        "rawWidth": 128,
+        "rawHeight": 128,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "isUuid": true,
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "ver": "1.0.12",
+      "displayName": "world-confetti"
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "dc9eae0f-5126-4436-a5bb-a9882ebd44bb@6c48a"
+  }
+}

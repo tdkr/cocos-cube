@@ -1,0 +1,15 @@
+{
+  "ver": "1.2.7",
+  "importer": "spine-data",
+  "imported": true,
+  "uuid": "5e9e3ae9-f248-474e-ace4-6135647a9199",
+  "files": [
+    ".bin",
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "syncNodeName": "cooking_upgrade_effect",
+    "atlasUuid": "1a8fe5a5-d0ef-4e0d-8d47-42bbad542645"
+  }
+}

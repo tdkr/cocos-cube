@@ -1,0 +1,13 @@
+UINoviceBattlePassView_giftLight.png
+size:940,252
+filter:Linear,Linear
+lightBall
+bounds:734,24,225,203
+offsets:5,9,232,229
+rotate:90
+radial_8
+bounds:2,2,249,247
+radial_9
+bounds:496,13,236,236
+rainbow3
+bounds:253,8,241,241

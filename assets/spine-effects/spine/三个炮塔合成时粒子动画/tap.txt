@@ -1,0 +1,8 @@
+tap.png
+size:204,168
+filter:Linear,Linear
+lightPoint_0
+bounds:166,129,35,35
+offsets:7,3,43,41
+neweffect_down3
+bounds:2,2,162,162

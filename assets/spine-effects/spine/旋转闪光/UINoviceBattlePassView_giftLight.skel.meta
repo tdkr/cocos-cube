@@ -1,0 +1,15 @@
+{
+  "ver": "1.2.7",
+  "importer": "spine-data",
+  "imported": true,
+  "uuid": "8028547d-ee22-459e-9346-ab3281a1639c",
+  "files": [
+    ".bin",
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "syncNodeName": "UINoviceBattlePassView_giftLight",
+    "atlasUuid": "f848334b-9a82-4117-9e96-45252d454cd3"
+  }
+}

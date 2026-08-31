@@ -1,0 +1,15 @@
+{
+  "ver": "1.2.7",
+  "importer": "spine-data",
+  "imported": true,
+  "uuid": "4f25509e-8e9b-46b0-8214-05c52de3ace0",
+  "files": [
+    ".bin",
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "syncNodeName": "reward_caidai",
+    "atlasUuid": "4f33b74e-0fb7-4428-b0cd-4db37640b7be"
+  }
+}

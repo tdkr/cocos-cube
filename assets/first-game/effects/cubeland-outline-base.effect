@@ -1,0 +1,17 @@
+// CubeLand outline compat layer
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: legacy/main-functions/outline-vs:vert
+      frag: legacy/main-functions/outline-fs:frag
+      rasterizerState:
+        cullMode: front
+      depthStencilState:
+        depthFunc: less_equal
+        depthTest: true
+        depthWrite: true
+      properties:
+        outlineColor: { value: [0.5, 0.5, 0.5, 1.0], target: baseColor, linear: true }
+        outlineWidth: { value: 1.0, target: outlineParams.x }
+        baseColorMap: { value: grey }
+}%

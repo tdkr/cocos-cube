@@ -1,0 +1,15 @@
+{
+  "ver": "1.2.7",
+  "importer": "spine-data",
+  "imported": true,
+  "uuid": "93302010-4ee0-4eb3-8249-1500408671b7",
+  "files": [
+    ".bin",
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "syncNodeName": "tap",
+    "atlasUuid": "b5d248ce-cad9-4f1f-ab72-53b2f6a45a64"
+  }
+}

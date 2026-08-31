@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "07b083d4-467f-4c08-94eb-0f1ffb6fb56c",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "07b083d4-467f-4c08-94eb-0f1ffb6fb56c@6c48a",
+      "displayName": "card2",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "07b083d4-467f-4c08-94eb-0f1ffb6fb56c",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "id": "f9941",
+      "imported": true,
+      "uuid": "07b083d4-467f-4c08-94eb-0f1ffb6fb56c@f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "imageUuidOrDatabaseUri": "07b083d4-467f-4c08-94eb-0f1ffb6fb56c@6c48a",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": 1,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 168,
+        "height": 64,
+        "rawWidth": 170,
+        "rawHeight": 66,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "vertices": {
+          "rawPosition": [
+            -84,
+            -32,
+            0,
+            84,
+            -32,
+            0,
+            -84,
+            32,
+            0,
+            84,
+            32,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            66,
+            168,
+            66,
+            0,
+            2,
+            168,
+            2
+          ],
+          "nuv": [
+            0,
+            0.030303030303030304,
+            0.9882352941176471,
+            0.030303030303030304,
+            0,
+            1,
+            0.9882352941176471,
+            1
+          ],
+          "minPos": [
+            -84,
+            -32,
+            0
+          ],
+          "maxPos": [
+            84,
+            32,
+            0
+          ]
+        },
+        "isUuid": true,
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "files": [
+        ".json"
+      ],
+      "subMetas": {},
+      "ver": "1.0.12",
+      "displayName": "card2"
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "07b083d4-467f-4c08-94eb-0f1ffb6fb56c@6c48a"
+  }
+}

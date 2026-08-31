@@ -1,0 +1,1012 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410",
+  "files": [
+    "__original-animation-0.bin",
+    "__original-animation-1.bin",
+    "__original-animation-2.bin",
+    "__original-animation-3.bin",
+    "__original-animation-4.bin"
+  ],
+  "subMetas": {
+    "30732": {
+      "importer": "gltf-skeleton",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@30732",
+      "displayName": "",
+      "id": "30732",
+      "name": "s6cc4b.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 10
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6ec10": {
+      "importer": "gltf-mesh",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@6ec10",
+      "displayName": "",
+      "id": "6ec10",
+      "name": "mcb60e.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 18
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "99d6c": {
+      "importer": "gltf-mesh",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@99d6c",
+      "displayName": "",
+      "id": "99d6c",
+      "name": "m805a.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 8524
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1900a": {
+      "importer": "gltf-animation",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@1900a",
+      "displayName": "",
+      "id": "1900a",
+      "name": "Vacuum_VacuumLoop.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.350000023841858
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "a129f": {
+      "importer": "gltf-animation",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@a129f",
+      "displayName": "",
+      "id": "a129f",
+      "name": "Vacuum_VacuumEnd.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.3499999940395355
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "aba7a": {
+      "importer": "gltf-animation",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@aba7a",
+      "displayName": "",
+      "id": "aba7a",
+      "name": "Vacuum_RenderIdle.animation",
+      "userData": {
+        "gltfIndex": 2,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.75
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "ace16": {
+      "importer": "gltf-animation",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@ace16",
+      "displayName": "",
+      "id": "ace16",
+      "name": "Vacuum_VacuumStart.animation",
+      "userData": {
+        "gltfIndex": 3,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "ed275": {
+      "importer": "gltf-animation",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@ed275",
+      "displayName": "",
+      "id": "ed275",
+      "name": "Vacuum_Idle.animation",
+      "userData": {
+        "gltfIndex": 4,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.75
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "f1394": {
+      "importer": "gltf-skeleton",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@f1394",
+      "displayName": "",
+      "id": "f1394",
+      "name": "s708e7.skeleton",
+      "userData": {
+        "gltfIndex": 1,
+        "jointsLength": 10
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0623d": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@0623d",
+      "displayName": "",
+      "id": "0623d",
+      "name": "VacuumShadow.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1c3f1": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@1c3f1",
+      "displayName": "",
+      "id": "1c3f1",
+      "name": "VacuumBooster_4.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7f652": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@7f652",
+      "displayName": "",
+      "id": "7f652",
+      "name": "VacuumBooster_Display.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "914c8": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@914c8",
+      "displayName": "",
+      "id": "914c8",
+      "name": "VacuumBooster_Down.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9bdef": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@9bdef",
+      "displayName": "",
+      "id": "9bdef",
+      "name": "VacuumBooster_3.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a26fd": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@a26fd",
+      "displayName": "",
+      "id": "a26fd",
+      "name": "VacuumBooster.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b76a6": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@b76a6",
+      "displayName": "",
+      "id": "b76a6",
+      "name": "VacuumBooster_Button_1.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9341": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@c9341",
+      "displayName": "",
+      "id": "c9341",
+      "name": "VacuumBooster_2.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9bc4": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@c9bc4",
+      "displayName": "",
+      "id": "c9bc4",
+      "name": "VacuumBoosterPipe.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2ef1": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@e2ef1",
+      "displayName": "",
+      "id": "e2ef1",
+      "name": "VacuumBooster_Button_2.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee0e0": {
+      "importer": "gltf-material",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@ee0e0",
+      "displayName": "",
+      "id": "ee0e0",
+      "name": "VacuumBooster_Down_2.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48ca9": {
+      "importer": "gltf-scene",
+      "uuid": "29b9c33b-0840-4aa4-8c64-41e7d0d75410@48ca9",
+      "displayName": "",
+      "id": "48ca9",
+      "name": "s6604c.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "normals": 2,
+    "tangents": 2,
+    "mountAllAnimationsOnPrefab": true,
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@6ec10",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@99d6c"
+      ],
+      "skeletons": [
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@30732",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@f1394"
+      ],
+      "textures": [],
+      "materials": [
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@0623d",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@1c3f1",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@7f652",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@914c8",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@9bdef",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@a26fd",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@b76a6",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@c9341",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@c9bc4",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@e2ef1",
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@ee0e0"
+      ],
+      "scenes": [
+        "29b9c33b-0840-4aa4-8c64-41e7d0d75410@48ca9"
+      ]
+    },
+    "materials": {
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@0623d": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumShadow",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@1c3f1": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBooster_4",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@7f652": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBooster_Display",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@914c8": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBooster_Down",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@9bdef": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBooster_3",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@a26fd": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBooster",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@b76a6": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBooster_Button_1",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@c9341": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBooster_2",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@c9bc4": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBoosterPipe",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@e2ef1": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBooster_Button_2",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      },
+      "29b9c33b-0840-4aa4-8c64-41e7d0d75410@ee0e0": {
+        "__type__": "cc.Material",
+        "_effectAsset": {
+          "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+        },
+        "_techIdx": 0,
+        "__id__": 0,
+        "_name": "VacuumBooster_Down_2",
+        "_states": [
+          {
+            "rasterizerState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            },
+            "depthStencilState": {}
+          }
+        ],
+        "_defines": [
+          {
+            "DCC_APP_NAME": 0
+          }
+        ],
+        "_props": [
+          {
+            "albedoScale": 1,
+            "emissiveScale": 1,
+            "mainColor": {
+              "__type__": "cc.Color",
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 255
+            },
+            "emissive": {
+              "__type__": "cc.Color",
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 255
+            }
+          }
+        ]
+      }
+    },
+    "animationImportSettings": [
+      {
+        "name": "Vacuum_VacuumLoop",
+        "duration": 1.350000023841858,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Vacuum_VacuumLoop",
+            "from": 0,
+            "to": 1.350000023841858,
+            "wrapMode": 2,
+            "previousId": "1900a"
+          }
+        ]
+      },
+      {
+        "name": "Vacuum_VacuumEnd",
+        "duration": 0.3499999940395355,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Vacuum_VacuumEnd",
+            "from": 0,
+            "to": 0.3499999940395355,
+            "wrapMode": 2,
+            "previousId": "a129f"
+          }
+        ]
+      },
+      {
+        "name": "Vacuum_RenderIdle",
+        "duration": 0.75,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Vacuum_RenderIdle",
+            "from": 0,
+            "to": 0.75,
+            "wrapMode": 2,
+            "previousId": "aba7a"
+          }
+        ]
+      },
+      {
+        "name": "Vacuum_VacuumStart",
+        "duration": 0.5,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Vacuum_VacuumStart",
+            "from": 0,
+            "to": 0.5,
+            "wrapMode": 2,
+            "previousId": "ace16"
+          }
+        ]
+      },
+      {
+        "name": "Vacuum_Idle",
+        "duration": 0.75,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Vacuum_Idle",
+            "from": 0,
+            "to": 0.75,
+            "wrapMode": 2,
+            "previousId": "ed275"
+          }
+        ]
+      }
+    ]
+  }
+}
