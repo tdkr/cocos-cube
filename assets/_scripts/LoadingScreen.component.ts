@@ -206,7 +206,7 @@ export class LoadingScreen extends Component {
                 x.horizontalAlign = HorizontalTextAlignment.CENTER;
                 x.verticalAlign = VerticalTextAlignment.CENTER;
                 var M = k.addComponent(LabelOutline);
-                M.color = new Color(111, 52, 30, 255);
+                M.color = new Color(116, 36, 87, 255);
                 M.width = 8;
                 u.addChild(k);
                 this.progressLabel = x;

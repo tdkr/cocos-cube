@@ -95,8 +95,8 @@ var ft = new Vec3(400, 0, 0);
 var mt = 864e5;
 var gt = 'cubeland.debug.pass-time-offset-ms';
 var vt = {
-    'wx-hcnl2': 'sprite/icon3/spriteFrame',
-    'wx-ylxc1': 'sprite/icon4/spriteFrame'
+    'wx-hcnl2': 'icon3/spriteFrame',
+    'wx-ylxc1': 'icon4/spriteFrame'
 };
 const { ccclass, property, executionOrder } = _decorator;
 function yt(...t: any[]) {
@@ -195,7 +195,7 @@ export class HomeScene extends Component {
     @property(Prefab)
     rewardReceivedPopupPrefab = null;
     playerStorage = new MemoryStorage();
-    passTestTimeOffsetMs;
+    passTestTimeOffsetMs = 0;
     saveService = new SaveService(this.playerStorage);
     rewardedAds = {
         show: function (e) {
@@ -241,7 +241,7 @@ export class HomeScene extends Component {
         this.platformService,
         this.rewardedAds,
         Date.now,
-        this.getPassTestNow
+        () => this.getPassTestNow()
     );
     clickBindings = [];
     storeItemNodes = [];
@@ -902,7 +902,7 @@ export class HomeScene extends Component {
                 this.platformService,
                 this.rewardedAds,
                 Date.now,
-                this.getPassTestNow,
+                () => this.getPassTestNow(),
                 PS.seeg.usesTestGroupFeatures ? ABTEST_PASS_TIER_CONFIG : void 0
             )),
             (this.journeyState = new JourneyState(
@@ -1204,7 +1204,7 @@ export class HomeScene extends Component {
                 if (f) {
                     Tween.stopAllByTarget(f);
                     f.setPosition(f.position.x, h ? 50 : 0, f.position.z);
-                    var g = h ? 1 : 0.73;
+                    var g = h ? 0.69 : 0.58;
                     var v = new Vec3(g, g, 1);
                     t
                         ? tween(f)
@@ -1746,11 +1746,13 @@ export class HomeScene extends Component {
         t &&
             i &&
             n &&
-            resources.load(t, SpriteFrame, function (r, a) {
-                r
-                    ? console.warn('[FavoriteReward] Failed to load variant icon ' + t, r)
-                    : isValid(i, !0) && PS.app.variantId === e && (n.spriteFrame = a);
-            });
+            loadStartupBundle(STARTUP_BUNDLES.home)
+                .then(bundle => bundle.load(t, SpriteFrame, function (r, a) {
+                    r
+                        ? console.warn('[FavoriteReward] Failed to load variant icon ' + t, r)
+                        : isValid(i, !0) && PS.app.variantId === e && (n.spriteFrame = a);
+                }))
+                .catch(error => console.warn('[HomeUI] Cannot load home artwork', error));
     }
     refreshPlatformRewardPopup(e, t, i) {
         var n;
@@ -2401,27 +2403,29 @@ export class HomeScene extends Component {
                 return r;
             });
             var s = a.map(function (e) {
-                return 'sprite/text_' + e + '/spriteFrame';
+                return 'text_' + e + '/spriteFrame';
             });
-            resources.load(s, SpriteFrame, function (i, a) {
-                if (!i && isValid(t, !0) && a.length === o.length) {
-                    for (var s = 0; s < o.length; s += 1) {
-                        var l;
-                        var u = o[s];
-                        var c = u.getComponent(Sprite);
-                        var h = a[s];
-                        if (!isValid(u, !0) || !c || !h) {
-                            return;
+            loadStartupBundle(STARTUP_BUNDLES.home)
+                .then(bundle => bundle.load(s, SpriteFrame, function (i, a) {
+                    if (!i && isValid(t, !0) && a.length === o.length) {
+                        for (var s = 0; s < o.length; s += 1) {
+                            var l;
+                            var u = o[s];
+                            var c = u.getComponent(Sprite);
+                            var h = a[s];
+                            if (!isValid(u, !0) || !c || !h) {
+                                return;
+                            }
+                            c.spriteFrame = h;
+                            null == (l = u.getComponent(UITransform)) || l.setContentSize(h.rect.width, h.rect.height);
+                            u.active = !0;
                         }
-                        c.spriteFrame = h;
-                        null == (l = u.getComponent(UITransform)) || l.setContentSize(h.rect.width, h.rect.height);
-                        u.active = !0;
+                        e.layoutStartLevelText(t, [n].concat(o, [r]));
+                    } else {
+                        console.warn('[HomeUI] Failed to load start level digits', i);
                     }
-                    e.layoutStartLevelText(t, [n].concat(o, [r]));
-                } else {
-                    console.warn('[HomeUI] Failed to load start level digits', i);
-                }
-            });
+                }))
+                .catch(error => console.warn('[HomeUI] Cannot load home artwork', error));
         } else {
             console.warn('[HomeUI] Start level artwork is incomplete');
         }

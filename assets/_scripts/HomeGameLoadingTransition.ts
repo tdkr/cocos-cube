@@ -15,6 +15,7 @@ import {
     resources,
     SpriteFrame
 } from 'cc';
+import { loadStartupBundle, STARTUP_BUNDLES } from './StartupBundleLoader';
 var g = 'sprite/loading_logo/spriteFrame';
 function v(e, t) {
     var i = new Node(e);
@@ -23,9 +24,11 @@ function v(e, t) {
     return i;
 }
 function y(e, t, i) {
-    resources.load(e, SpriteFrame, function (n, r) {
-        n ? console.warn('[HomeLoadingTransition] Failed to load ' + e, n) : isValid(t, !0) && (i.spriteFrame = r);
-    });
+    loadStartupBundle(STARTUP_BUNDLES.home)
+        .then(bundle => bundle.load(e, SpriteFrame, function (n, r) {
+            n ? console.warn('[HomeLoadingTransition] Failed to load ' + e, n) : isValid(t, !0) && (i.spriteFrame = r);
+        }))
+        .catch(error => console.warn('[HomeUI] Cannot load home artwork', error));
 }
 /*generateKey:*/
 export class HomeGameLoadingTransition {
@@ -63,13 +66,13 @@ export class HomeGameLoadingTransition {
         this.root.addChild(this.maskNode);
         this.backgroundNode = v('HomeGameLoadingBackground', e.layer);
         this.backgroundNode.setPosition(0, 190);
-        this.backgroundNode.addComponent(Graphics).fillColor = new Color(166, 207, 240, 255);
+        this.backgroundNode.addComponent(Graphics).fillColor = new Color(222, 151, 209, 255);
         this.maskNode.addChild(this.backgroundNode);
         var c = v('HomeGameLoadingBackgroundArtwork', e.layer);
         var h = c.addComponent(Sprite);
         h.sizeMode = Sprite.SizeMode.CUSTOM;
         this.backgroundNode.addChild(c);
-        y('sprite/level-transition-background/spriteFrame', c, h);
+        y('store_background/spriteFrame', c, h);
         this.patternNode = v('HomeGameLoadingPattern', e.layer);
         this.backgroundNode.addChild(this.patternNode);
         resources.load(g, SpriteFrame, function (e, i) {
@@ -90,7 +93,7 @@ export class HomeGameLoadingTransition {
         b.sizeMode = Sprite.SizeMode.CUSTOM;
         this.iconNode.active = !1;
         this.root.addChild(this.iconNode);
-        y('sprite/level-transition-icon/spriteFrame', this.iconNode, b);
+        y('level-transition-icon/spriteFrame', this.iconNode, b);
     }
     play() {
         var e = this;
@@ -159,7 +162,7 @@ export class HomeGameLoadingTransition {
             u.setContentSize(2 * this.openMaskRadius, 2 * this.openMaskRadius);
         var f = this.backgroundNode.getComponent(Graphics);
         null == f || f.clear();
-        f && ((f.fillColor = new Color(166, 207, 240, 255)), f.rect(0.5 * -h, 0.5 * -d, h, d), f.fill());
+        f && ((f.fillColor = new Color(222, 151, 209, 255)), f.rect(0.5 * -h, 0.5 * -d, h, d), f.fill());
     }
     rebuildPattern(e, t) {
         var i;

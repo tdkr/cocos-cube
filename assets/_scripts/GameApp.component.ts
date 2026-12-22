@@ -1746,8 +1746,12 @@ export class GameApp extends Component {
                 reason: t.levelStateManager.isFailed ? 'revive_close' : 'return_home'
             }));
         loadStartupBundle(STARTUP_BUNDLES.home)
-            .then(function (e) {
-                return e.loadScene(t.homeSceneName, function (e, i) {
+            .then(function (home) {
+                // Creator can put Home in the launch bundle when previewing that scene directly.
+                const bundle = home.getSceneInfo(t.homeSceneName)
+                    ? home
+                    : assetManager.bundles.find(candidate => !!candidate.getSceneInfo(t.homeSceneName)) ?? home;
+                return bundle.loadScene(t.homeSceneName, function (e, i) {
                     var n;
                     !e && i
                         ? (null == (n = t.gameUi) || n.hideModal(), director.runScene(i))
@@ -7003,12 +7007,12 @@ export class GameApp extends Component {
                 r.setProperty('mainTexture', this.voxelBaseTexture),
                 r.setProperty('mainColor', new Vec4(e.r, e.g, e.b, e.a)),
                 r.setProperty('highlightColor', new Vec4(0.87, 0.87, 0.87, 1)),
-                r.setProperty('shadowColor', new Vec4(0.32 * e.r, 0.32 * e.g, 0.32 * e.b, e.a)),
+                r.setProperty('shadowColor', new Vec4(0.46 * e.r + 0.04, 0.4 * e.g + 0.02, 0.49 * e.b + 0.07, e.a)),
                 r.setProperty('specularColor', new Vec4(0.5019608, 0.5019608, 0.5019608, 1)),
                 r.setProperty('rampThreshold', 0.75),
                 r.setProperty('rampSmoothing', 0.35),
-                r.setProperty('specularRoughness', 0.52),
-                r.setProperty('specularIntensity', 0.58),
+                r.setProperty('specularSize', 0.56),
+                r.setProperty('specularIntensity', 0.78),
                 r.setProperty('normalStrength', 1.15),
                 r.setProperty('baseLight', 0.18),
                 r.setProperty('colorBrightness', 1.12),
